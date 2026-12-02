@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+*.obj
+*.user
+*.suo
+bin/
+obj/
